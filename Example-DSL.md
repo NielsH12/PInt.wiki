@@ -1,5 +1,7 @@
 # Small example of DSL program
 
+***
+
 endpoint My-Webserver{
 	uri:"http://example.org/"
 	
