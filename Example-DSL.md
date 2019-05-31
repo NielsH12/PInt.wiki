@@ -1,6 +1,6 @@
 # Small example of DSL program
 
-`
+
 endpoint My-Webserver {
 	uri:"http://example.org/"
 	
@@ -39,6 +39,6 @@ rolepolicy: everyone can access My-Webserver.readArticle
 
 rolepolicy: Admin can access My-Webserver.modifyArticle
 rolepolicy: User can access My-Webserver.submitArticle
-`
+
 
 
