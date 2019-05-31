@@ -1,7 +1,7 @@
 # Small example of DSL program
 
 endpoint My-Webserver {
-	uri:"http://example.org/"
+    uri:"http://example.org/"
 	
 	resource submitArticle {
 		path: "article"
