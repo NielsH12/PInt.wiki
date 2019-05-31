@@ -1,4 +1,4 @@
-**P**olicy-enforcing **Int**ermediary: PInt
+# **P**olicy-enforcing **Int**ermediary: PInt
 
 PInt is programmed using a domain-specific language that generates a Java-based intermediary that applies policies on HTTP requests. PInt is designed to be flexible and easy to configure to work in any REST-based system in need of policy-enforcement.
 
