@@ -1,4 +1,5 @@
-```endpoint My-Webserver {
+```
+endpoint My-Webserver {
     uri:"http://example.org/"
     resource submitArticle {
         path: "article"
@@ -34,4 +35,5 @@ capabilities{
 rolepolicy: everyone can access My-Webserver.readArticle
 
 rolepolicy: Admin can access My-Webserver.modifyArticle
-rolepolicy: User can access My-Webserver.submitArticle```
+rolepolicy: User can access My-Webserver.submitArticle
+```
