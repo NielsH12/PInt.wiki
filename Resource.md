@@ -19,5 +19,10 @@ Optional:
         verb: GET
         produces: json
         parameters: "xPos" int "yPos" int
+        body {
+            someKey: string
+            someOtherKey: string
+            someInt: int
+        } 
     }
 ```
